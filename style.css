@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0d0d0d, #050505);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+  position: relative;
+}
+
+/* Glow */
+.bg-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: linear-gradient(45deg, #00f5d4, #0bbcd6);
+  filter: blur(200px);
+  opacity: 0.12;
+  top: 5%;
+  right: 10%;
+}
+
+/* GLASS CARD */
+.glass-card {
+  width: 95%;
+  max-width: 1400px;
+  height: 85vh;
+  border-radius: 28px;
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.6);
+}
+
+/* TEXT */
+.hero-content {
+  max-width: 50%;
+}
+
+.headline {
+  font-size: 52px;
+  letter-spacing: 10px;
+  margin-bottom: 25px;
+  font-weight: 600;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.headline span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.space {
+  width: 30px;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 16px;
+  opacity: 0.65;
+  margin-bottom: 45px;
+  max-width: 480px;
+  line-height: 1.6;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  gap: 45px;
+  margin-bottom: 50px;
+}
+
+.stat {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.stat h2 {
+  font-size: 30px;
+  background: linear-gradient(45deg, #00f5d4, #0bbcd6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 6px;
+}
+
+.stat p {
+  font-size: 13px;
+  opacity: 0.55;
+}
+
+/* CTA */
+.cta {
+  padding: 14px 28px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(45deg, #00f5d4, #0bbcd6);
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 245, 212, 0.35);
+}
+
+/* VISUAL */
+.hero-visual {
+  width: 42%;
+  position: relative;
+  perspective: 1000px;
+}
+
+.visual-img {
+  width: 100%;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.shadow {
+  position: absolute;
+  width: 80%;
+  height: 35px;
+  background: black;
+  filter: blur(28px);
+  opacity: 0.5;
+  bottom: -10px;
+  left: 10%;
+}
+
+/* SCROLL */
+.spacer {
+  height: 200vh;
+}
